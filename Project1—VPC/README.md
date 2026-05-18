@@ -116,8 +116,6 @@ Type **yes** when asked.
 * VPC ID
 * Subnet IDs
 
-These outputs will be used in the next projects (EC2, ALB, Jenkins, EKS).
-VPC, IGW, 2 public subnets, public route table. Save the outputs; you’ll reuse subnet IDs later.
 ---
 
 # 🧽 Clean Up (to avoid AWS bills)
